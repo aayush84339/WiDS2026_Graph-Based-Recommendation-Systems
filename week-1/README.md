@@ -12,13 +12,13 @@ By the end of this week, you should be able to perform Exploratory Data Analysis
 
 ## Learning Resources
 
-* [NumPy - Keith Galli](https://www.youtube.com/watch?v=QUT1VHiLmmI) 
-* [Pandas - Official Tutorial](https://pandas.pydata.org/docs/user_guide/10min.html) 
-* [Recommendation Systems - Sacharidis](https://dsachar.net/course/recsys/)
-* [Sparse Matrices - SciPy](https://docs.scipy.org/doc/scipy/tutorial/sparse.html)
-* [Google Recommendation Systems](https://developers.google.com/machine-learning/recommendation) 
-* [Recommendation Evaluation - James Briggs](https://www.youtube.com/watch?v=BD9TkvEsKwM)
-* [Gini Coefficient - Khan Academy](https://www.khanacademy.org/economics-finance-domain/ap-microeconomics/ap-consumer-producer-surplus/inequality/v/gini-coefficient-and-lorenz-curve)
+* [NumPy - Keith Galli](https://www.youtube.com/watch?v=QUT1VHiLmm) - Focus on arrays, indexing, slicing, broadcasting, vectorization, matrix multiplication, aggregation and top-K operations (argpartition).
+* [Pandas - Official Tutorial](https://pandas.pydata.org/docs/user_guide/10min.html) - Focus on DataFrames, reading CSV/TSV files, filtering, handling missing values, groupby(), aggregation, sorting and merging.
+* [Recommendation Systems - Sacharidis](https://dsachar.net/course/recsys/) - Focus on explicit vs. implicit feedback, user-item interaction matrices, User-Based and Item-Based Collaborative Filtering, cosine similarity and cold-start problems.
+* [Sparse Matrices - SciPy](https://docs.scipy.org/doc/scipy/tutorial/sparse.html) - Understand sparsity, dense vs. sparse matrices, CSR/CSC formats, sparse matrix operations and multiplication.
+* [Google Recommendation Systems](https://developers.google.com/machine-learning/recommendation) - Focus on recommendation system architecture, candidate generation, scoring, collaborative filtering, matrix factorization basics and evaluation considerations.
+* [Recommendation Evaluation - James Briggs](https://www.youtube.com/watch?v=BD9TkvEsKwM) - Focus on Precision@K, Recall@K, MAP, NDCG@K, ranking quality and the importance of recommendation order. Additionally, understand HitRate@K.
+* [Gini Coefficient - Khan Academy](https://www.khanacademy.org/economics-finance-domain/ap-microeconomics/ap-consumer-producer-surplus/inequality/v/gini-coefficient-and-lorenz-curve) - Understand the Gini coefficient, Lorenz Curve, cumulative distributions and how to interpret inequality/popularity concentration.
 
 ### Additional References (when implementing)
 
