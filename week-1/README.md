@@ -12,7 +12,7 @@ By the end of this week, you should be able to perform Exploratory Data Analysis
 
 ## Learning Resources
 
-* [NumPy - Keith Galli](https://www.youtube.com/watch?v=QUT1VHiLmm) - Focus on arrays, indexing, slicing, broadcasting, vectorization, matrix multiplication, aggregation and top-K operations (argpartition).
+* [NumPy - Keith Galli](https://www.youtube.com/watch?v=QUT1VHiLmmI) - Focus on arrays, indexing, slicing, broadcasting, vectorization, matrix multiplication, aggregation and top-K operations (argpartition).
 * [Pandas - Official Tutorial](https://pandas.pydata.org/docs/user_guide/10min.html) - Focus on DataFrames, reading CSV/TSV files, filtering, handling missing values, groupby(), aggregation, sorting and merging.
 * [Recommendation Systems - Sacharidis](https://dsachar.net/course/recsys/) - Focus on explicit vs. implicit feedback, user-item interaction matrices, User-Based and Item-Based Collaborative Filtering, cosine similarity and cold-start problems.
 * [Sparse Matrices - SciPy](https://docs.scipy.org/doc/scipy/tutorial/sparse.html) - Understand sparsity, dense vs. sparse matrices, CSR/CSC formats, sparse matrix operations and multiplication.
