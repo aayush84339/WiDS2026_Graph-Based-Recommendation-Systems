@@ -43,7 +43,7 @@ $$\mathrm{sim}_{\mathrm{shrunk}}(i, j) = \frac{n_{ij}}{n_{ij} + \beta} \cdot \fr
 
 *(Hint: Notice $n_{ij} = (R_{\mathrm{train}}^\top R_{\mathrm{train}})_{ij}$ can be computed in a single matrix multiplication.)* Zero out the diagonal ($\mathrm{sim}(i, i) = 0$).
 
-3. Keep only the **top-$K_{\mathrm{nbr}}$** neighbors per item (try $K_{\mathrm{nbr}} = 50$) and compute score matrix $\hat{Y} = R_{\mathrm{train}} S_{\mathrm{topK}}$.
+3. Keep only the top-$K_{\mathrm{nbr}}$ neighbors per item (try $K_{\mathrm{nbr}} = 50$) and compute score matrix $\hat{Y} = R_{\mathrm{train}} S_{\mathrm{topK}}$.
 
 4. **Benchmark & Ablation**: Evaluate and report the following table in `week1_report.md`:
 
