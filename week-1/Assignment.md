@@ -35,12 +35,15 @@ Write a helper that downloads/loads **MovieLens 100K** (`u.data` and `u.item` fr
 
 ## Part 3: Vectorized Item-KNN Collaborative Filtering & Shrinkage Ablation
 
-1. Construct the binary training interaction matrix $R_{\text{train}} \in \{0, 1\}^{|\mathcal{U}| \times |\mathcal{I}|}$.
+1. Construct the binary training interaction matrix $R_{\text{train}} \in \{0, 1\}^{|U| \times |I|}$.
 2. Implement **Item-Item Cosine Similarity with Shrinkage** in pure NumPy:
-   $$\text{sim}_{\text{shrunk}}(i, j) = \frac{n_{ij}}{n_{ij} + \beta} \cdot \frac{\mathbf{r}_{:,i}^\top \mathbf{r}_{:,j}}{\|\mathbf{r}_{:,i}\|_2 \|\mathbf{r}_{:,j}\|_2 + \epsilon}$$
-   *(Hint: Notice $n_{ij} = (R_{\text{train}}^\top R_{\text{train}})_{ij}$ can be computed in a single matrix multiplication!)* Zero out the diagonal ($\text{sim}(i, i) = 0$).
+
+$$\text{sim}_{\text{shrunk}}(i, j) = \frac{n_{ij}}{n_{ij} + \beta} \cdot \frac{\mathbf{r}_{:, i}^\top \mathbf{r}_{:, j}}{\|\mathbf{r}_{:, i}\|_2 \|\mathbf{r}_{:, j}\|_2 + \epsilon}$$
+
+*(Hint: Notice $n_{ij} = (R_{\text{train}}^\top R_{\text{train}})_{ij}$ can be computed in a single matrix multiplication!)* Zero out the diagonal ($\text{sim}(i, i) = 0$).
 3. Keep only the **top-$K_{\text{nbr}}$** neighbors per item (try $K_{\text{nbr}} = 50$) and compute score matrix $\hat{Y} = R_{\text{train}} S_{\text{topK}}$.
-4. **Benchmark & Ablation:** Evaluate and report the following table in `week1_report.md`:
+4. **Benchmark & Ablation**: Evaluate and report the following table in `week1_report.md`:
+
 
 | Model | Recall@10 | NDCG@10 | Recall@20 | NDCG@20 | HitRate@20 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
