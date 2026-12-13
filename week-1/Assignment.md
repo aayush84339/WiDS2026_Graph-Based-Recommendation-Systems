@@ -27,7 +27,7 @@ Write a helper that downloads/loads **MovieLens 100K** (`u.data` and `u.item` fr
 1. **Per-User Train/Test Split:** For each user $u$, randomly hold out **20%** of their positive interactions (at least 1 item per user) into `test_set`, keeping 80% in `train_set` (seed `42`). Explain in `week1_report.md` why a naive global random split introduces cold-user/cold-item leakage or skewed evaluation compared to a per-user split.
 2. **Vectorized Top-K Metrics:** Implement a function `evaluate_ranking(scores_matrix, train_mask, test_dict, k_list=[10, 20])`:
    * **Crucial:** Before taking `top-K`, mask out all training items (`scores[train_mask] = -np.inf`) so already-seen items are never recommended.
-   * Use `np.argpartition` (not full `np.argsort`) for $O(|\mathcal{I}|)$ top-$K$ extraction, then sort only the top $K$ items per user.
+   * Use `np.argpartition` (not full `np.argsort`) for $O(|\mathcal{I}|)$ top-K extraction, then sort only the top $K$ items per user.
    * Compute user-averaged **Precision@K**, **Recall@K**, **HitRate@K**, and **NDCG@K** for $K \in \{10, 20\}$.
    * Handle users with `len(test_dict[u]) == 0` gracefully without dividing by zero.
 
