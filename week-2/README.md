@@ -14,7 +14,7 @@ This week bridges classical linear algebra with deep learning in **PyTorch**. Yo
 ---
 
 
-## Learning Resources
+## Resources
 
 * [3Blue1Brown: Neural Networks (Videos 1–4)](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) — Visual intuition for forward passes, gradient descent, and backpropagation.
 * [Aladdin Persson: PyTorch Tensor Tutorial](https://www.youtube.com/watch?v=x9JiIFvlUwk) — Practical guide to tensor creation, indexing, broadcasting, and reshaping.
