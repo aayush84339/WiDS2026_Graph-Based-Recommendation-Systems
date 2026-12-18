@@ -11,7 +11,7 @@
 
 ## Part 1: Theoretical Derivation (`week2_report.md`)
 
-1. 1. **MAP Derivation of BPR-Opt:** Starting from Bayes' rule $p(\Theta \mid >_u) \propto p(>_u \mid \Theta) p(\Theta)$, derive the BPR objective:
+1. **MAP Derivation of BPR-Opt:** Starting from Bayes' rule $p(\Theta \mid >_u) \propto p(>_u \mid \Theta) p(\Theta)$, derive the BPR objective:
 
 $$\mathcal{L}_{\text{BPR}} = -\sum_{(u,i,j)\in\mathcal{D}_S} \ln \sigma(\hat{y}_{ui} - \hat{y}_{uj}) + \frac{\lambda}{2} \|\Theta\|_2^2$$
 
@@ -19,25 +19,7 @@ assuming $\Theta \sim \mathcal{N}(0, \lambda^{-1}I)$.
 
 2. **Exact Gradients:** For dot-product Matrix Factorization $\hat{y}_{ui} = \mathbf{p}_u^\top \mathbf{q}_i$, derive the partial derivatives of $\ell_{\text{BPR}}(u,i,j) = -\ln\sigma(\hat{y}_{ui} - \hat{y}_{uj})$ with respect to $\mathbf{p}_u$, $\mathbf{q}_i$, and $\mathbf{q}_j$. Show how the factor $\sigma(\hat{y}_{uj} - \hat{y}_{ui}) = 1 - \sigma(\hat{y}_{ui} - \hat{y}_{uj})$ acts as an adaptive gradient weight for hard vs. easy triplets.
 
-
-2. **Exact Gradients:** For dot-product Matrix Factorization
-   \[
-   \hat{y}_{ui} = \mathbf{p}_u^\top \mathbf{q}_i,
-   \]
-   derive the partial derivatives of
-   \[
-   \ell_{\text{BPR}}(u,i,j)
-   = -\ln\sigma(\hat{y}_{ui} - \hat{y}_{uj})
-   \]
-   with respect to \(\mathbf{p}_u\), \(\mathbf{q}_i\), and \(\mathbf{q}_j\). Show how the factor
-   \[
-   \sigma(\hat{y}_{uj} - \hat{y}_{ui})
-   = 1 - \sigma(\hat{y}_{ui} - \hat{y}_{uj})
-   \]
-   acts as an adaptive gradient weight for hard vs. easy triplets.
-
-3. **Why Not Pointwise MSE/BCE?** Explain why training MF with MSE toward \(y \in \{0,1\}\) (or BCE with unweighted random negatives) optimizes calibration over ranking and penalizes true un-interacted positives differently from BPR.
-
+3. **Why Not Pointwise MSE/BCE?** Explain why training MF with MSE toward $y \in \{0,1\}$ (or BCE with unweighted random negatives) optimizes calibration over ranking and penalizes true un-interacted positives differently from BPR.
 ---
 
 ## Part 2: PyTorch Matrix Factorization — Pointwise BCE vs. Pairwise BPR
